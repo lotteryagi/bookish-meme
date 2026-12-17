@@ -1,251 +1,6 @@
 {
-  "generated_at": "2026-12-10 22:01:01 UTC",
+  "generated_at": "2026-12-17 12:29:26 UTC",
   "matches": {
-    "https://www.oddsportal.com/football/h2h/brentford-xYe7DwID/fulham-69ZiU2Om/#0pkBTumC": {
-      "match_link": "https://www.oddsportal.com/football/h2h/brentford-xYe7DwID/fulham-69ZiU2Om/#0pkBTumC",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-12 15:00:00 UTC",
-      "kickoff_local": "2026-12-12T18:00:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/ipswich-thqhB2MB/newcastle-utd-p6ahwuwJ/#2DNSoN2t": {
-      "match_link": "https://www.oddsportal.com/football/h2h/ipswich-thqhB2MB/newcastle-utd-p6ahwuwJ/#2DNSoN2t",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-12 15:00:00 UTC",
-      "kickoff_local": "2026-12-12T18:00:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/leeds-tUxUbLR2/liverpool-lId4TMwf/#AwRzp1Xh": {
-      "match_link": "https://www.oddsportal.com/football/h2h/leeds-tUxUbLR2/liverpool-lId4TMwf/#AwRzp1Xh",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-12 15:00:00 UTC",
-      "kickoff_local": "2026-12-12T18:00:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/chelsea-4fGZN2oK/manchester-city-Wtn9Stg0/#riPrru25": {
-      "match_link": "https://www.oddsportal.com/football/h2h/chelsea-4fGZN2oK/manchester-city-Wtn9Stg0/#riPrru25",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-12 17:30:00 UTC",
-      "kickoff_local": "2026-12-12T20:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/arsenal-hA1Zm19f/bournemouth-OtpNdwrc/#Op5wFtYI": {
-      "match_link": "https://www.oddsportal.com/football/h2h/arsenal-hA1Zm19f/bournemouth-OtpNdwrc/#Op5wFtYI",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-13 14:00:00 UTC",
-      "kickoff_local": "2026-12-13T17:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/brighton-2XrRecc3/everton-KluSTr9s/#lOdPxpQP": {
-      "match_link": "https://www.oddsportal.com/football/h2h/brighton-2XrRecc3/everton-KluSTr9s/#lOdPxpQP",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-13 14:00:00 UTC",
-      "kickoff_local": "2026-12-13T17:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/nottingham-UsushcZr/sunderland-WSzc94ws/#jHSjtJWH": {
-      "match_link": "https://www.oddsportal.com/football/h2h/nottingham-UsushcZr/sunderland-WSzc94ws/#jHSjtJWH",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-13 14:00:00 UTC",
-      "kickoff_local": "2026-12-13T17:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/aston-villa-W00wmLO0/coventry-GOvB22xg/#pfreXNmm": {
-      "match_link": "https://www.oddsportal.com/football/h2h/aston-villa-W00wmLO0/coventry-GOvB22xg/#pfreXNmm",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-13 16:30:00 UTC",
-      "kickoff_local": "2026-12-13T19:30:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/crystal-palace-AovF1Mia/manchester-united-ppjDR086/#hKo3V1Ia": {
-      "match_link": "https://www.oddsportal.com/football/h2h/crystal-palace-AovF1Mia/manchester-united-ppjDR086/#hKo3V1Ia",
-      "league": "england-premier-league",
-      "kickoff_utc": "2026-12-13 19:00:00 UTC",
-      "kickoff_local": "2026-12-13T22:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/elche-4jl02tPF/sevilla-h8oAv4Ts/#db53RZE8": {
-      "match_link": "https://www.oddsportal.com/football/h2h/elche-4jl02tPF/sevilla-h8oAv4Ts/#db53RZE8",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-11 20:00:00 UTC",
-      "kickoff_local": "2026-12-11T23:00:00+03:00",
-      "match_day": "2026-12-11"
-    },
-    "https://www.oddsportal.com/football/h2h/alaves-hxt57t2q/levante-G8FL0ShI/#0ffsKi7r": {
-      "match_link": "https://www.oddsportal.com/football/h2h/alaves-hxt57t2q/levante-G8FL0ShI/#0ffsKi7r",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-12 13:00:00 UTC",
-      "kickoff_local": "2026-12-12T16:00:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/rayo-vallecano-8bcjFy6O/villarreal-lUatW5jE/#fenixiTQ": {
-      "match_link": "https://www.oddsportal.com/football/h2h/rayo-vallecano-8bcjFy6O/villarreal-lUatW5jE/#fenixiTQ",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-12 15:15:00 UTC",
-      "kickoff_local": "2026-12-12T18:15:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/barcelona-SKbpVP5K/malaga-25tIqYiJ/#nBhkIVye": {
-      "match_link": "https://www.oddsportal.com/football/h2h/barcelona-SKbpVP5K/malaga-25tIqYiJ/#nBhkIVye",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-12 17:30:00 UTC",
-      "kickoff_local": "2026-12-12T20:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/betis-vJbTeCGP/racing-santander-nVpEwOrl/#fBSBLqRk": {
-      "match_link": "https://www.oddsportal.com/football/h2h/betis-vJbTeCGP/racing-santander-nVpEwOrl/#fBSBLqRk",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-12 20:00:00 UTC",
-      "kickoff_local": "2026-12-12T23:00:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/atl-madrid-jaarqpLQ/valencia-CQeaytrD/#QextR53S": {
-      "match_link": "https://www.oddsportal.com/football/h2h/atl-madrid-jaarqpLQ/valencia-CQeaytrD/#QextR53S",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-13 13:00:00 UTC",
-      "kickoff_local": "2026-12-13T16:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/ath-bilbao-IP5zl0cJ/dep-a-coruna-Q51ZzMS6/#SOQJJNe2": {
-      "match_link": "https://www.oddsportal.com/football/h2h/ath-bilbao-IP5zl0cJ/dep-a-coruna-Q51ZzMS6/#SOQJJNe2",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-13 15:15:00 UTC",
-      "kickoff_local": "2026-12-13T18:15:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/getafe-dboeiWOt/real-sociedad-jNvak2f3/#nVrqvDbE": {
-      "match_link": "https://www.oddsportal.com/football/h2h/getafe-dboeiWOt/real-sociedad-jNvak2f3/#nVrqvDbE",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-13 17:30:00 UTC",
-      "kickoff_local": "2026-12-13T20:30:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/osasuna-ETdxjU8a/real-madrid-W8mj7MDD/#fydcG967": {
-      "match_link": "https://www.oddsportal.com/football/h2h/osasuna-ETdxjU8a/real-madrid-W8mj7MDD/#fydcG967",
-      "league": "spain-laliga",
-      "kickoff_utc": "2026-12-13 20:00:00 UTC",
-      "kickoff_local": "2026-12-13T23:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/frosinone-pfo9H1Wp/udinese-rXw8YKDE/#f1eBYCTF": {
-      "match_link": "https://www.oddsportal.com/football/h2h/frosinone-pfo9H1Wp/udinese-rXw8YKDE/#f1eBYCTF",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-12 19:45:00 UTC",
-      "kickoff_local": "2026-12-12T22:45:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/cagliari-SCGVmKHb/venezia-MkPmVv50/#vVf4I0wI": {
-      "match_link": "https://www.oddsportal.com/football/h2h/cagliari-SCGVmKHb/venezia-MkPmVv50/#vVf4I0wI",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-12 14:00:00 UTC",
-      "kickoff_local": "2026-12-12T17:00:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/lecce-G8lYsMgU/sassuolo-QDdvI0zl/#nH19Eixp": {
-      "match_link": "https://www.oddsportal.com/football/h2h/lecce-G8lYsMgU/sassuolo-QDdvI0zl/#nH19Eixp",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-12 17:00:00 UTC",
-      "kickoff_local": "2026-12-12T20:00:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/bologna-0M9xNN8N/como-ttyLthOA/#nebCGv8U": {
-      "match_link": "https://www.oddsportal.com/football/h2h/bologna-0M9xNN8N/como-ttyLthOA/#nebCGv8U",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-12 19:45:00 UTC",
-      "kickoff_local": "2026-12-12T22:45:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/as-roma-zVqqL0ma/lazio-URcSl02h/#GUvxXahB": {
-      "match_link": "https://www.oddsportal.com/football/h2h/as-roma-zVqqL0ma/lazio-URcSl02h/#GUvxXahB",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-13 11:30:00 UTC",
-      "kickoff_local": "2026-12-13T14:30:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/inter-Iw7eKK25/torino-MZFZnvX4/#27YLzrgn": {
-      "match_link": "https://www.oddsportal.com/football/h2h/inter-Iw7eKK25/torino-MZFZnvX4/#27YLzrgn",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-13 14:00:00 UTC",
-      "kickoff_local": "2026-12-13T17:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/fiorentina-Q3A3IbXH/parma-6DxlaxHN/#Mmc3zZb3": {
-      "match_link": "https://www.oddsportal.com/football/h2h/fiorentina-Q3A3IbXH/parma-6DxlaxHN/#Mmc3zZb3",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-13 17:00:00 UTC",
-      "kickoff_local": "2026-12-13T20:00:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/ac-milan-8Sa8HInO/napoli-69Dxbc61/#fs5HCV6d": {
-      "match_link": "https://www.oddsportal.com/football/h2h/ac-milan-8Sa8HInO/napoli-69Dxbc61/#fs5HCV6d",
-      "league": "italy-serie-a",
-      "kickoff_utc": "2026-12-13 19:45:00 UTC",
-      "kickoff_local": "2026-12-13T22:45:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/hamburger-v9k3aY5F/schalke-0Ija0Ej9/#rHtxRGdc": {
-      "match_link": "https://www.oddsportal.com/football/h2h/hamburger-v9k3aY5F/schalke-0Ija0Ej9/#rHtxRGdc",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-12 19:30:00 UTC",
-      "kickoff_local": "2026-12-12T22:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/1-fc-koln-WG9pOTse/rb-leipzig-KbS1suSm/#jsppPfR9": {
-      "match_link": "https://www.oddsportal.com/football/h2h/1-fc-koln-WG9pOTse/rb-leipzig-KbS1suSm/#jsppPfR9",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-12 14:30:00 UTC",
-      "kickoff_local": "2026-12-12T17:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/augsburg-fTVNku3I/dortmund-nP1i5US1/#Y3bdEwDi": {
-      "match_link": "https://www.oddsportal.com/football/h2h/augsburg-fTVNku3I/dortmund-nP1i5US1/#Y3bdEwDi",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-12 14:30:00 UTC",
-      "kickoff_local": "2026-12-12T17:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/elversberg-6in2Eknb/paderborn-G2Op923t/#fwZNHCJq": {
-      "match_link": "https://www.oddsportal.com/football/h2h/elversberg-6in2Eknb/paderborn-G2Op923t/#fwZNHCJq",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-12 14:30:00 UTC",
-      "kickoff_local": "2026-12-12T17:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/union-berlin-pzHW4oaE/vfb-stuttgart-nJQmYp1B/#tU14CHs4": {
-      "match_link": "https://www.oddsportal.com/football/h2h/union-berlin-pzHW4oaE/vfb-stuttgart-nJQmYp1B/#tU14CHs4",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-12 14:30:00 UTC",
-      "kickoff_local": "2026-12-12T17:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/b-monchengladbach-88HSzjDr/eintracht-frankfurt-8vndvXTk/#jNgj3D4j": {
-      "match_link": "https://www.oddsportal.com/football/h2h/b-monchengladbach-88HSzjDr/eintracht-frankfurt-8vndvXTk/#jNgj3D4j",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-12 17:30:00 UTC",
-      "kickoff_local": "2026-12-12T20:30:00+03:00",
-      "match_day": "2026-12-12"
-    },
-    "https://www.oddsportal.com/football/h2h/freiburg-fiEQZ7C7/mainz-EuakNmc1/#M73K8ZtT": {
-      "match_link": "https://www.oddsportal.com/football/h2h/freiburg-fiEQZ7C7/mainz-EuakNmc1/#M73K8ZtT",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-13 14:30:00 UTC",
-      "kickoff_local": "2026-12-13T17:30:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/bayern-munich-nVp0wiqd/hoffenheim-hQAtP9Sl/#Es0CAeCG": {
-      "match_link": "https://www.oddsportal.com/football/h2h/bayern-munich-nVp0wiqd/hoffenheim-hQAtP9Sl/#Es0CAeCG",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-13 16:30:00 UTC",
-      "kickoff_local": "2026-12-13T19:30:00+03:00",
-      "match_day": "2026-12-13"
-    },
-    "https://www.oddsportal.com/football/h2h/bayer-leverkusen-4jcj2zMd/werder-bremen-Ig1f1fy3/#b7mhNYeM": {
-      "match_link": "https://www.oddsportal.com/football/h2h/bayer-leverkusen-4jcj2zMd/werder-bremen-Ig1f1fy3/#b7mhNYeM",
-      "league": "germany-bundesliga",
-      "kickoff_utc": "2026-12-13 18:30:00 UTC",
-      "kickoff_local": "2026-12-13T21:30:00+03:00",
-      "match_day": "2026-12-13"
-    },
     "https://www.oddsportal.com/football/h2h/brentford-xYe7DwID/newcastle-utd-p6ahwuwJ/#61OFdvHb": {
       "match_link": "https://www.oddsportal.com/football/h2h/brentford-xYe7DwID/newcastle-utd-p6ahwuwJ/#61OFdvHb",
       "league": "england-premier-league",
@@ -504,6 +259,286 @@
       "kickoff_utc": "2026-12-20 18:30:00 UTC",
       "kickoff_local": "2026-12-20T21:30:00+03:00",
       "match_day": "2026-12-20"
+    },
+    "https://www.oddsportal.com/football/h2h/aston-villa-W00wmLO0/leeds-tUxUbLR2/#trVrmRq2": {
+      "match_link": "https://www.oddsportal.com/football/h2h/aston-villa-W00wmLO0/leeds-tUxUbLR2/#trVrmRq2",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-26 12:30:00 UTC",
+      "kickoff_local": "2026-12-26T15:30:00+03:00",
+      "match_day": "2026-12-26"
+    },
+    "https://www.oddsportal.com/football/h2h/bournemouth-OtpNdwrc/tottenham-UDg08Ohm/#fP7eE3r1": {
+      "match_link": "https://www.oddsportal.com/football/h2h/bournemouth-OtpNdwrc/tottenham-UDg08Ohm/#fP7eE3r1",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-26 15:00:00 UTC",
+      "kickoff_local": "2026-12-26T18:00:00+03:00",
+      "match_day": "2026-12-26"
+    },
+    "https://www.oddsportal.com/football/h2h/brentford-xYe7DwID/ipswich-thqhB2MB/#pWF9N7LE": {
+      "match_link": "https://www.oddsportal.com/football/h2h/brentford-xYe7DwID/ipswich-thqhB2MB/#pWF9N7LE",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-26 15:00:00 UTC",
+      "kickoff_local": "2026-12-26T18:00:00+03:00",
+      "match_day": "2026-12-26"
+    },
+    "https://www.oddsportal.com/football/h2h/brighton-2XrRecc3/fulham-69ZiU2Om/#pCPF1Qbe": {
+      "match_link": "https://www.oddsportal.com/football/h2h/brighton-2XrRecc3/fulham-69ZiU2Om/#pCPF1Qbe",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-26 15:00:00 UTC",
+      "kickoff_local": "2026-12-26T18:00:00+03:00",
+      "match_day": "2026-12-26"
+    },
+    "https://www.oddsportal.com/football/h2h/everton-KluSTr9s/sunderland-WSzc94ws/#CpC83nUr": {
+      "match_link": "https://www.oddsportal.com/football/h2h/everton-KluSTr9s/sunderland-WSzc94ws/#CpC83nUr",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-26 15:00:00 UTC",
+      "kickoff_local": "2026-12-26T18:00:00+03:00",
+      "match_day": "2026-12-26"
+    },
+    "https://www.oddsportal.com/football/h2h/hull-city-S66R0t75/liverpool-lId4TMwf/#hxTNa4T7": {
+      "match_link": "https://www.oddsportal.com/football/h2h/hull-city-S66R0t75/liverpool-lId4TMwf/#hxTNa4T7",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-26 17:30:00 UTC",
+      "kickoff_local": "2026-12-26T20:30:00+03:00",
+      "match_day": "2026-12-26"
+    },
+    "https://www.oddsportal.com/football/h2h/manchester-city-Wtn9Stg0/newcastle-utd-p6ahwuwJ/#MB9mGPDl": {
+      "match_link": "https://www.oddsportal.com/football/h2h/manchester-city-Wtn9Stg0/newcastle-utd-p6ahwuwJ/#MB9mGPDl",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-26 20:00:00 UTC",
+      "kickoff_local": "2026-12-26T23:00:00+03:00",
+      "match_day": "2026-12-26"
+    },
+    "https://www.oddsportal.com/football/h2h/chelsea-4fGZN2oK/coventry-GOvB22xg/#8lNUAUy9": {
+      "match_link": "https://www.oddsportal.com/football/h2h/chelsea-4fGZN2oK/coventry-GOvB22xg/#8lNUAUy9",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-27 14:00:00 UTC",
+      "kickoff_local": "2026-12-27T17:00:00+03:00",
+      "match_day": "2026-12-27"
+    },
+    "https://www.oddsportal.com/football/h2h/manchester-united-ppjDR086/nottingham-UsushcZr/#hdJHLojR": {
+      "match_link": "https://www.oddsportal.com/football/h2h/manchester-united-ppjDR086/nottingham-UsushcZr/#hdJHLojR",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-27 16:30:00 UTC",
+      "kickoff_local": "2026-12-27T19:30:00+03:00",
+      "match_day": "2026-12-27"
+    },
+    "https://www.oddsportal.com/football/h2h/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/#GEQx986L": {
+      "match_link": "https://www.oddsportal.com/football/h2h/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/#GEQx986L",
+      "league": "england-premier-league",
+      "kickoff_utc": "2026-12-27 19:00:00 UTC",
+      "kickoff_local": "2026-12-27T22:00:00+03:00",
+      "match_day": "2026-12-27"
+    },
+    "https://www.oddsportal.com/football/h2h/coventry-GOvB22xg/liverpool-lId4TMwf/#v9XCu1bc": {
+      "match_link": "https://www.oddsportal.com/football/h2h/coventry-GOvB22xg/liverpool-lId4TMwf/#v9XCu1bc",
+      "league": "england-premier-league",
+      "kickoff_utc": "2027-01-02 15:00:00 UTC",
+      "kickoff_local": "2027-01-02T18:00:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/atl-madrid-jaarqpLQ/rayo-vallecano-8bcjFy6O/#UTpWgGfT": {
+      "match_link": "https://www.oddsportal.com/football/h2h/atl-madrid-jaarqpLQ/rayo-vallecano-8bcjFy6O/#UTpWgGfT",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-02 13:00:00 UTC",
+      "kickoff_local": "2027-01-02T16:00:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/levante-G8FL0ShI/valencia-CQeaytrD/#GOV8aKQi": {
+      "match_link": "https://www.oddsportal.com/football/h2h/levante-G8FL0ShI/valencia-CQeaytrD/#GOV8aKQi",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-02 15:15:00 UTC",
+      "kickoff_local": "2027-01-02T18:15:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/osasuna-ETdxjU8a/real-sociedad-jNvak2f3/#QkTmCcAc": {
+      "match_link": "https://www.oddsportal.com/football/h2h/osasuna-ETdxjU8a/real-sociedad-jNvak2f3/#QkTmCcAc",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-02 17:30:00 UTC",
+      "kickoff_local": "2027-01-02T20:30:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/barcelona-SKbpVP5K/espanyol-QFfPdh1J/#OUrNyHYp": {
+      "match_link": "https://www.oddsportal.com/football/h2h/barcelona-SKbpVP5K/espanyol-QFfPdh1J/#OUrNyHYp",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-02 20:00:00 UTC",
+      "kickoff_local": "2027-01-02T23:00:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/sevilla-h8oAv4Ts/villarreal-lUatW5jE/#b3ReAyuA": {
+      "match_link": "https://www.oddsportal.com/football/h2h/sevilla-h8oAv4Ts/villarreal-lUatW5jE/#b3ReAyuA",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-03 13:00:00 UTC",
+      "kickoff_local": "2027-01-03T16:00:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/getafe-dboeiWOt/real-madrid-W8mj7MDD/#0Cy2lfIj": {
+      "match_link": "https://www.oddsportal.com/football/h2h/getafe-dboeiWOt/real-madrid-W8mj7MDD/#0Cy2lfIj",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-03 15:15:00 UTC",
+      "kickoff_local": "2027-01-03T18:15:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/ath-bilbao-IP5zl0cJ/racing-santander-nVpEwOrl/#dGnOexQG": {
+      "match_link": "https://www.oddsportal.com/football/h2h/ath-bilbao-IP5zl0cJ/racing-santander-nVpEwOrl/#dGnOexQG",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-03 17:30:00 UTC",
+      "kickoff_local": "2027-01-03T20:30:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/elche-4jl02tPF/malaga-25tIqYiJ/#ljqGcbe4": {
+      "match_link": "https://www.oddsportal.com/football/h2h/elche-4jl02tPF/malaga-25tIqYiJ/#ljqGcbe4",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-03 17:30:00 UTC",
+      "kickoff_local": "2027-01-03T20:30:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/celta-vigo-8pvUZFhf/dep-a-coruna-Q51ZzMS6/#hnhiswBN": {
+      "match_link": "https://www.oddsportal.com/football/h2h/celta-vigo-8pvUZFhf/dep-a-coruna-Q51ZzMS6/#hnhiswBN",
+      "league": "spain-laliga",
+      "kickoff_utc": "2027-01-03 20:00:00 UTC",
+      "kickoff_local": "2027-01-03T23:00:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/cagliari-SCGVmKHb/genoa-d0PJxeie/#beL9jok1": {
+      "match_link": "https://www.oddsportal.com/football/h2h/cagliari-SCGVmKHb/genoa-d0PJxeie/#beL9jok1",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-02 11:30:00 UTC",
+      "kickoff_local": "2027-01-02T14:30:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/fiorentina-Q3A3IbXH/lazio-URcSl02h/#YR21dywK": {
+      "match_link": "https://www.oddsportal.com/football/h2h/fiorentina-Q3A3IbXH/lazio-URcSl02h/#YR21dywK",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-02 14:00:00 UTC",
+      "kickoff_local": "2027-01-02T17:00:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/torino-MZFZnvX4/venezia-MkPmVv50/#8rK5hSyn": {
+      "match_link": "https://www.oddsportal.com/football/h2h/torino-MZFZnvX4/venezia-MkPmVv50/#8rK5hSyn",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-02 14:00:00 UTC",
+      "kickoff_local": "2027-01-02T17:00:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/as-roma-zVqqL0ma/frosinone-pfo9H1Wp/#I1geoBUI": {
+      "match_link": "https://www.oddsportal.com/football/h2h/as-roma-zVqqL0ma/frosinone-pfo9H1Wp/#I1geoBUI",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-02 17:00:00 UTC",
+      "kickoff_local": "2027-01-02T20:00:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/ac-milan-8Sa8HInO/monza-4YSMlwj7/#xOiukgVg": {
+      "match_link": "https://www.oddsportal.com/football/h2h/ac-milan-8Sa8HInO/monza-4YSMlwj7/#xOiukgVg",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-02 19:45:00 UTC",
+      "kickoff_local": "2027-01-02T22:45:00+03:00",
+      "match_day": "2027-01-02"
+    },
+    "https://www.oddsportal.com/football/h2h/inter-Iw7eKK25/sassuolo-QDdvI0zl/#UclXjF0s": {
+      "match_link": "https://www.oddsportal.com/football/h2h/inter-Iw7eKK25/sassuolo-QDdvI0zl/#UclXjF0s",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-03 11:30:00 UTC",
+      "kickoff_local": "2027-01-03T14:30:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/atalanta-8C9JjMXu/udinese-rXw8YKDE/#G8NDj66b": {
+      "match_link": "https://www.oddsportal.com/football/h2h/atalanta-8C9JjMXu/udinese-rXw8YKDE/#G8NDj66b",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-03 14:00:00 UTC",
+      "kickoff_local": "2027-01-03T17:00:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/como-ttyLthOA/lecce-G8lYsMgU/#6LOHlPJD": {
+      "match_link": "https://www.oddsportal.com/football/h2h/como-ttyLthOA/lecce-G8lYsMgU/#6LOHlPJD",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-03 14:00:00 UTC",
+      "kickoff_local": "2027-01-03T17:00:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/napoli-69Dxbc61/parma-6DxlaxHN/#plemmXa6": {
+      "match_link": "https://www.oddsportal.com/football/h2h/napoli-69Dxbc61/parma-6DxlaxHN/#plemmXa6",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-03 17:00:00 UTC",
+      "kickoff_local": "2027-01-03T20:00:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/bologna-0M9xNN8N/juventus-C06aJvIB/#QsN1h7Kl": {
+      "match_link": "https://www.oddsportal.com/football/h2h/bologna-0M9xNN8N/juventus-C06aJvIB/#QsN1h7Kl",
+      "league": "italy-serie-a",
+      "kickoff_utc": "2027-01-03 19:45:00 UTC",
+      "kickoff_local": "2027-01-03T22:45:00+03:00",
+      "match_day": "2027-01-03"
+    },
+    "https://www.oddsportal.com/football/h2h/dortmund-nP1i5US1/mainz-EuakNmc1/#fyArsTne": {
+      "match_link": "https://www.oddsportal.com/football/h2h/dortmund-nP1i5US1/mainz-EuakNmc1/#fyArsTne",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-08 19:30:00 UTC",
+      "kickoff_local": "2027-01-08T22:30:00+03:00",
+      "match_day": "2027-01-08"
+    },
+    "https://www.oddsportal.com/football/h2h/1-fc-koln-WG9pOTse/freiburg-fiEQZ7C7/#YunXvbNO": {
+      "match_link": "https://www.oddsportal.com/football/h2h/1-fc-koln-WG9pOTse/freiburg-fiEQZ7C7/#YunXvbNO",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-09 14:30:00 UTC",
+      "kickoff_local": "2027-01-09T17:30:00+03:00",
+      "match_day": "2027-01-09"
+    },
+    "https://www.oddsportal.com/football/h2h/augsburg-fTVNku3I/vfb-stuttgart-nJQmYp1B/#21Dju7H7": {
+      "match_link": "https://www.oddsportal.com/football/h2h/augsburg-fTVNku3I/vfb-stuttgart-nJQmYp1B/#21Dju7H7",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-09 14:30:00 UTC",
+      "kickoff_local": "2027-01-09T17:30:00+03:00",
+      "match_day": "2027-01-09"
+    },
+    "https://www.oddsportal.com/football/h2h/eintracht-frankfurt-8vndvXTk/schalke-0Ija0Ej9/#0fS9p2gm": {
+      "match_link": "https://www.oddsportal.com/football/h2h/eintracht-frankfurt-8vndvXTk/schalke-0Ija0Ej9/#0fS9p2gm",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-09 14:30:00 UTC",
+      "kickoff_local": "2027-01-09T17:30:00+03:00",
+      "match_day": "2027-01-09"
+    },
+    "https://www.oddsportal.com/football/h2h/elversberg-6in2Eknb/hoffenheim-hQAtP9Sl/#fe0x3A9E": {
+      "match_link": "https://www.oddsportal.com/football/h2h/elversberg-6in2Eknb/hoffenheim-hQAtP9Sl/#fe0x3A9E",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-09 14:30:00 UTC",
+      "kickoff_local": "2027-01-09T17:30:00+03:00",
+      "match_day": "2027-01-09"
+    },
+    "https://www.oddsportal.com/football/h2h/paderborn-G2Op923t/rb-leipzig-KbS1suSm/#dIPlcuwg": {
+      "match_link": "https://www.oddsportal.com/football/h2h/paderborn-G2Op923t/rb-leipzig-KbS1suSm/#dIPlcuwg",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-09 14:30:00 UTC",
+      "kickoff_local": "2027-01-09T17:30:00+03:00",
+      "match_day": "2027-01-09"
+    },
+    "https://www.oddsportal.com/football/h2h/b-monchengladbach-88HSzjDr/bayern-munich-nVp0wiqd/#h2pHrtOa": {
+      "match_link": "https://www.oddsportal.com/football/h2h/b-monchengladbach-88HSzjDr/bayern-munich-nVp0wiqd/#h2pHrtOa",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-09 17:30:00 UTC",
+      "kickoff_local": "2027-01-09T20:30:00+03:00",
+      "match_day": "2027-01-09"
+    },
+    "https://www.oddsportal.com/football/h2h/union-berlin-pzHW4oaE/werder-bremen-Ig1f1fy3/#O4Rta18t": {
+      "match_link": "https://www.oddsportal.com/football/h2h/union-berlin-pzHW4oaE/werder-bremen-Ig1f1fy3/#O4Rta18t",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-10 14:30:00 UTC",
+      "kickoff_local": "2027-01-10T17:30:00+03:00",
+      "match_day": "2027-01-10"
+    },
+    "https://www.oddsportal.com/football/h2h/bayer-leverkusen-4jcj2zMd/hamburger-v9k3aY5F/#QFrPtKhC": {
+      "match_link": "https://www.oddsportal.com/football/h2h/bayer-leverkusen-4jcj2zMd/hamburger-v9k3aY5F/#QFrPtKhC",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-01-10 16:30:00 UTC",
+      "kickoff_local": "2027-01-10T19:30:00+03:00",
+      "match_day": "2027-01-10"
+    },
+    "https://www.oddsportal.com/football/h2h/eintracht-frankfurt-8vndvXTk/freiburg-fiEQZ7C7/#t4hnIeX8": {
+      "match_link": "https://www.oddsportal.com/football/h2h/eintracht-frankfurt-8vndvXTk/freiburg-fiEQZ7C7/#t4hnIeX8",
+      "league": "germany-bundesliga",
+      "kickoff_utc": "2027-02-12 14:30:00 UTC",
+      "kickoff_local": "2027-02-12T17:30:00+03:00",
+      "match_day": "2027-02-12"
     }
   }
 }
